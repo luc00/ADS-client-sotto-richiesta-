@@ -1,0 +1,6 @@
+{
+  "name": "QuotaAds — Gestione Meta & TikTok Ads",
+  "description": "Acquista online la gestione delle tue campagne pubblicitarie su Meta, Instagram e TikTok. Prezzi trasparenti, pagamento sicuro e attivazione in 24/48 ore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
